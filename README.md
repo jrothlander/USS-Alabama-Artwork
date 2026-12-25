@@ -1,6 +1,9 @@
 # USS Alabama (BB-60) artwork
 
-Pictures of a 3D model of the battleship USS Alabama, inside and out, rendered in Blender.
+Pictures of a 3D model of the battleship USS Alabama, inside and out, rendered in Blender. There are plenty of errors and mistakes here, and this is just my first draft. 
+
+## AI Usage
+Everyone asks about AI usage, so I will explain in detail where I use it. I use it where it makes sense. The way I built this was based on the USS South Dakota (BB-57) blueprints, Alabama's sister ship, and I am reworking it for modifications they made to Alabama, like the fleet admiral's quarters (not yet added). I use AI to help me set up materials, measure spacing, and help me build Python scripts to build tools that allow me to speed things up. I designed a method to draw the footprints for each deck, then have the script render the walls for the room. I also created a script to place duplicate objects such as the stairs/ladder, doors, windows, 20mm, 40mm, and 5" guns. I created the models of a single gun in another file, then ran the scripts to place them. That way I can adjust a single model and refresh it in a dozen places in the ship all at once. AI was a great help in generating these and other tools. But the best use of AI is being able to ask it how to do things I didn't know how to do in Blender, and have it step me through the process. 
 
 ![The whole ship](images/outside_whole.jpg)
 
