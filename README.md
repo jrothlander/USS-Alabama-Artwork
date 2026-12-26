@@ -26,6 +26,14 @@ Pictures of a 3D model of the battleship USS Alabama, inside and out, rendered i
 | ![Bunks](images/inside_bunks.jpg) Bunks | ![Plotting room](images/inside_plot.jpg) Main battery plotting room |
 | ![Rangekeeper](images/inside_keeper.jpg) Rangekeeper | |
 
+## Video
+
+Click the picture to download the video (1080p, 60 frames a second, with sound).
+
+| |
+|---|
+| [![Building the Battleship](video/building-the-battleship.jpg)](https://github.com/jrothlander/USS-Alabama-Artwork/raw/main/video/building-the-battleship.mp4) Building the Battleship (2:57, 90 MB): the ship drawn, built deck by deck, and taken to sea |
+
 ## How accurate is it?
 
 - The layout and deck heights follow the U.S. National Archives plans of the sister ship USS South Dakota (BB-57), plus photographs of the Alabama.
