@@ -32,7 +32,7 @@ Click the picture to download the video (1080p, 60 frames a second, with sound).
 
 | |
 |---|
-| [![Building the Battleship](video/building-the-battleship.jpg)](https://github.com/jrothlander/USS-Alabama-Artwork/raw/main/video/building-the-battleship.mp4) Building the Battleship (2:57, 90 MB): the ship drawn, built deck by deck, and taken to sea |
+| [![Building the Battleship](video/building-the-battleship.jpg)](https://github.com/jrothlander/USS-Alabama-Artwork/raw/main/video/building-the-battleship.mp4) Building the Battleship (3:12, 93 MB): the ship drawn, built deck by deck, and taken to sea |
 
 ## How accurate is it?
 
