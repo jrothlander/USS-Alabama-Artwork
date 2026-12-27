@@ -28,7 +28,7 @@ Pictures of a 3D model of the battleship USS Alabama, inside and out, rendered i
 
 ## Video
 
-Click the picture to download the video (1080p, 60 frames a second, with sound).
+Click the picture to download the video (1080p, 60 frames per second, with sound).
 
 | |
 |---|
@@ -40,5 +40,23 @@ Click the picture to download the video (1080p, 60 frames a second, with sound).
 - The bow number follows the ship as displayed in Mobile, Alabama. The lettering of the stern name is a guess.
 - The furniture is representative, not copied from the ship.
 
+## What is wrong?
+
+Apparently the builders strayed a bit from the blueprints. After constructing this based on the USS South Dakota blueprints and then comparing with the real ship in Mobile Bay, there are a number of differences, mostly around the superstructure and bridge area. So what is here does not match. I did compare it to pictures from the 1940s, and it looks like some of the changes were made later. My goal is to set it up based on the original design, not the final one we have today. But I may change my mind or end up with a version of each. I have not decided. I kind of like having the original design, but I like the idea of doing a virtual tour of what we have today.
+
+You will notice differences in the bridge, windows, radar, antennas, etc. due to my design coming from the 1940 South Dakota blueprints. Some of these are errors and some I just need to finish. It looks like they update the radar systems at some point, which I think I have read about before. You will also notice several little mistakes with the ladders and railings. A few are backwards; a few are missing or in the wrong place. I am also missing a few walls in the superstructure, where the blueprints do not align, and I have cutouts of the superstructure decks that do not exist, to allow for the 5" guns to rotate. It's tricky to find the documentation and the details, so I have made do with what I have. I have plenty of pictures, and the actual ship is a short drive from my home. So I will eventually work through the details. 
+
+I am hoping to create an online version where someone can walk through the ship, and it will be accurate. I have created a couple of Windows, Xbox, and Roblox games with walkthroughs and gameplay that allows you to shoot the guns. My goal is to publish the games and walking tour online.   
+
+For the most part, don't take these as truth. But they are reasonable. As an example, the turret designs are hard to work through because of the lack of detail, pictures, etc. The pointer sight stations are not correct and are only approximate estimations. I don't have any pictures of them, and I only have a drawing from the original manual. So I will work through these as I have time. I just want to point out that if you look closely and inspect it, you will find issues. 
+
+
 ## AI Usage
-Everyone asks about AI usage, so I will explain in detail where I use it. I use it where it makes sense. The way I built this was based on the USS South Dakota (BB-57) blueprints, Alabama's sister ship, and I am reworking it for modifications they made to Alabama, like the fleet admiral's quarters (not yet added). I use AI to help me set up materials, measure spacing, and help me build Python scripts to build tools that allow me to speed things up. I designed a method to draw the footprints for each deck, then have the script render the walls for the room. I also created a script to place duplicate objects such as the stairs/ladder, doors, windows, 20mm, 40mm, and 5" guns. I created the models of a single gun in another file, then ran the scripts to place them. That way I can adjust a single model and refresh it in a dozen places in the ship all at once. AI was a great help in generating these and other tools. But the best use of AI is being able to ask it how to do things I didn't know how to do in Blender, and have it step me through the process. 
+Everyone asks about AI usage these days, so I will explain in detail where I use it. And no, these are not built by AI. But I do use AI where it makes sense.
+
+The way I built this was based on the USS South Dakota (BB-57) blueprints, Alabama's sister ship, and I am reworking it for modifications they made to Alabama, like the fleet admiral's quarters (not yet added). I use AI to help me set up materials, measure spacing, and help me build Python scripts to build tools that allow me to speed things up. 
+
+But the best use of AI is being able to ask it how to do things I didn't know how to do in Blender and have it step me through the process. When I run into something in Blender I just cannot get to work, I check with AI to see if it can resolve my issue, fix something, or correct part of the drawing. AI is a great tool and really helps me get past roadblocks. But AI can't build something like this. At least not yet. 
+
+### Custom Tools 
+I designed a method to draw the footprints for each deck, then have the script render the walls for the room. I also created a script to place duplicate objects such as the stairs/ladder, doors, windows, 20mm, 40mm, and 5" guns. I created the models of a single gun in another file, then ran the scripts to place them. That way I can adjust a single model and refresh it in a dozen places in the ship all at once. AI was a great help in generating the other tools. 
