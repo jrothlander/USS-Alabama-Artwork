@@ -18,7 +18,7 @@ South Dakota is Alabama's sister ship. Alabama had its own differences, so these
 
 ![A hull skinned over the sections](../images/blueprint_3_hull.jpg)
 
-*3. A first test hull is stretched over the cross sections. It was built before the hull lines were retraced, so it will change.*
+*3. The hull is skinned over the sections. Its lines follow the outer plate line traced on all ten cross sections, and its bow follows the bow line on the cutaway.*
 
 ![The model](../images/outside_whole.jpg)
 
