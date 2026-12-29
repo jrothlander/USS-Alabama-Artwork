@@ -23,11 +23,21 @@ A tear runs across the sheet just below the main deck, and it appears to have be
 
 The part above the tear was moved up before tracing the hull line. The centerline on this view also leans slightly, so each row of the picture was shifted to make it vertical. The original scan is unchanged.
 
-The same tear crosses the views for frames 12-1/2 and 26. Their drawn decks agree with the printed heights, so those were not moved.
-
 ### Lesson for the other sheets
 
 Before tracing across a tear or a taped seam, check a deck line near it against its printed height above the base line.
+
+## Other tears and taped creases
+
+![The tear at frame 12-1/2 and the crease on the aft sheet](other_tears.png)
+
+### The same tear at frames 12-1/2 and 26
+
+The tear that spoiled frame 3 runs on across the forward sections sheet, through the views for frames 12-1/2 and 26. Here it does little harm: the drawn decks are within about 2 inches of their printed heights. Those two views were not moved.
+
+### A second one on the aft sections sheet
+
+The aft sections sheet has a similar taped crease across its right half, over the frame 83 views. The lines appear to run straight through it, so nothing was moved. This was judged by eye and not measured against printed heights, so check it again before tracing frame 83.
 
 ## Other faults in the scans
 
