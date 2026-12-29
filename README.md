@@ -37,8 +37,9 @@ Click the picture to download the video (1080p, 60 frames per second, with sound
 ## How accurate is it?
 
 - The layout and deck heights follow the U.S. National Archives plans of the sister ship USS South Dakota (BB-57), plus photographs of the Alabama.
-- The bow number follows the ship as displayed in Mobile, Alabama. The lettering of the stern name is a guess.
+- This video is an older version and the decks are laid out flat. In the current version, I corrected this and I will update the video once I am finished.
 - The furniture is representative, not copied from the ship.
+- There are a few errors in the blueprints and I have corrected detailed those in the docs folder.
 
 ## What is wrong?
 
@@ -48,8 +49,7 @@ You will notice differences in the bridge, windows, radar, antennas, etc. due to
 
 I am hoping to create an online version where someone can walk through the ship, and it will be accurate. I have created a couple of Windows, Xbox, and Roblox games with walkthroughs and gameplay that allows you to shoot the guns. My goal is to publish the games and walking tour online.   
 
-For the most part, don't take these as truth. But they are reasonable. As an example, the turret designs are hard to work through because of the lack of detail, pictures, etc. The pointer sight stations are not correct and are only approximate estimations. I don't have any pictures of them, and I only have a drawing from the original manual. So I will work through these as I have time. I just want to point out that if you look closely and inspect it, you will find issues. 
-
+For the most part, don't take these as truth. But they are reasonable. As an example, the turret designs are hard to work through because of the lack of detail, pictures, etc. The pointer sight stations are not correct and are only approximate estimations. I don't have any pictures of them, and I only have a drawing from the original manual. So I will work through these as I have time. I just want to point out that if you look closely and inspect it, you will find issues. This is just an initial draft or rough draft. I will be making corrections as I have time. 
 
 ## The blueprints
 
