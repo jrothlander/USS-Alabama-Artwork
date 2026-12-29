@@ -1,6 +1,6 @@
 # Errors found in the blueprint scans
 
-The model follows the U.S. National Archives plans of USS South Dakota (BB-57). This page records places where a scan is wrong, so the mistake is not traced into the model again.
+The model follows the U.S. National Archives plans of USS South Dakota (BB-57). This page records places where a scan is wrong, and how the drawings were corrected and lined up, so nothing has to be worked out twice.
 
 ## Cross section at frame 3: the sheet was taped back together out of line
 
@@ -28,3 +28,34 @@ The same tear crosses the views for frames 12-1/2 and 26. Their drawn decks agre
 ### Lesson for the other sheets
 
 Before tracing across a tear or a taped seam, check a deck line near it against its printed height above the base line.
+
+## Other faults in the scans
+
+### Cross section centerlines lean
+
+The centerline on a cross section is not quite vertical, so measuring from a single column is wrong at the top or bottom. From top to bottom, at full size, it drifts about 6 inches on frame 3, 3-1/2 inches on frame 12-1/2 and 1-1/2 inches on frame 26.
+
+**Fix:** follow the dash-dot centerline down the drawing and shift each row of the picture until it is vertical. Do this before tracing the hull line. The other sections still need to be checked.
+
+### Deck plans are tilted and off center
+
+Several deck plans sat at a slight angle or to one side, by up to about 6 feet, and did not line up with each other.
+
+**Fix:** each plan was straightened and centered on the same centerline as the side view cutaway and the cross sections.
+
+### Third deck plan appears bent
+
+The third deck print looks to be bent or distorted in the scan.
+
+**Fix:** it was aligned by hand against the main deck.
+
+## Lining the drawings up
+
+These are not faults in the scans, but each one caused a mistake until it was understood.
+
+- **Bow reference:** line the plans up on the forward perpendicular and the main deck. The half deck moved about 4 feet forward, and a few other plans came back 1 to 2 feet. The bow tips do not all end at the same place, because the upper decks flare out past the lower ones.
+- **Second deck sheet:** it also draws the main deck and half deck outlines overhead. Only the line labeled as the second deck is that deck's edge.
+- **Sloped decks:** the plans are flat drawings, but many decks rise toward the ends. Take the slope from the side view cutaway. The platforms and bottoms fold upward at the stern.
+- **Triple bottom:** the sheet titled Inner Bottom is the lowest plan, the 3rd Bottom is above it, and the hold is on top of that. No plan shows the outer shell plating.
+- **Frame 83:** the tower view and the machinery room view on the second cross section sheet are the top and bottom of the same cut, under one caption.
+- **Hull line:** on a cross section, trace the outer line of the side plating. Lines that point to labels can look like part of the structure.
