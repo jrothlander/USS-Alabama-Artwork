@@ -69,3 +69,14 @@ These are not faults in the scans, but each one caused a mistake until it was un
 - **Triple bottom:** the sheet titled Inner Bottom is the lowest plan, the 3rd Bottom is above it, and the hold is on top of that. No plan shows the outer shell plating.
 - **Frame 83:** the tower view and the machinery room view on the second cross section sheet are the top and bottom of the same cut, under one caption.
 - **Hull line:** on a cross section, trace the outer line of the side plating. Lines that point to labels can look like part of the structure.
+
+## Frames 3 and 12-1/2 raised a little more
+
+After the mend, frames 3 and 12-1/2 still stopped short of the main deck line taken from the side view, by
+about 13 inches and 16 inches. Both were opened a little further at the tear. The band around the tear is
+stretched rather than cut, so every line stays unbroken, and everything above it moves up to meet the deck.
+
+This is a fit to the side view, not a second reading of the sheet: the drawn sections now sit about a foot
+above the main deck heights printed beside them.
+
+![Frames 3 and 12-1/2 after raising](frames_3_and_12_raised.png)
