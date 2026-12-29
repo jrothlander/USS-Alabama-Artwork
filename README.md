@@ -51,6 +51,12 @@ I am hoping to create an online version where someone can walk through the ship,
 For the most part, don't take these as truth. But they are reasonable. As an example, the turret designs are hard to work through because of the lack of detail, pictures, etc. The pointer sight stations are not correct and are only approximate estimations. I don't have any pictures of them, and I only have a drawing from the original manual. So I will work through these as I have time. I just want to point out that if you look closely and inspect it, you will find issues. 
 
 
+## The blueprints
+
+![The drawings lined up in 3D](images/blueprint_1_cutaway_and_sections.jpg)
+
+The model is built from the National Archives plans of the sister ship USS South Dakota. See [the blueprints and how they became the model](docs/blueprints.md).
+
 The plan scans have their own mistakes too. See [errors found in the blueprint scans](docs/blueprint-errors.md).
 
 ## AI Usage
