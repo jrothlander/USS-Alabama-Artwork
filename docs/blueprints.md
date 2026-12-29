@@ -18,11 +18,11 @@ South Dakota is Alabama's sister ship. Alabama had its own differences, so these
 
 ![A hull skinned over the sections](../images/blueprint_3_hull.jpg)
 
-*3. The hull is skinned over the sections. Its lines follow the outer plate line traced on all ten cross sections, and its bow follows the bow line on the cutaway.*
+*3. The hull built over the sections, as the ship model carries it now: its lines follow the outer plate line traced on the cross sections, with the step along each side, the rounded bow from the main deck drawing and a rounded stern.*
 
 ![The model](../images/outside_whole.jpg)
 
-*4. The model of USS Alabama. This picture is of the earlier version with flat decks, which is now being reworked to match the drawings above.*
+*4. The model of USS Alabama with the hull built from these drawings.*
 
 Some of the scans have faults, including a tear that was taped back out of line. See [errors found in the blueprint scans](blueprint-errors.md).
 
