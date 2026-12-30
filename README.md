@@ -1,6 +1,6 @@
 # USS Alabama (BB-60) artwork
 
-Pictures of a 3D model of the battleship USS Alabama, inside and out, rendered in Blender. There are plenty of errors and mistakes here, and this is just my first draft. 
+Pictures of a 3D model of the battleship USS Alabama for a video game. This includes both inside and outside. There are plenty of errors and mistakes here, and this is just my first draft. 
 
 ![The whole ship](images/outside_whole.jpg)
 
